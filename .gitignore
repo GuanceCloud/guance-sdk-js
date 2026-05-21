@@ -1,0 +1,20 @@
+.DS_Store
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+.env
+.env.*
+
+.turbo/
+.cache/
+coverage/
+
+*.tsbuildinfo
+
+# Keep generated package artifacts checked in for direct SDK consumption.
+!dist/
+!dist/**
